@@ -1,0 +1,53 @@
+.arrowBtn {
+
+    width: 36px;
+    height: 36px;
+
+    border-radius: 50%;
+    background-color: #000;
+    border: 3px solid #000000;
+    cursor: pointer;
+    padding: 0;
+    transition: 0.4s ease;
+
+}
+.arrowsContainer {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: 0.3s ease;
+}
+.arrowBtn span {
+    position: absolute;
+    width: 14px;
+    height: 3px;
+    border-radius: 4px;
+    background-color: #FFF;
+    transition: 0.4s ease;
+}
+
+span.arrowTail {
+    top: calc(50% - 1.5px);
+    left: 18px;
+    width: 0;
+
+}
+.arrowBtn:hover {
+    background-color: #FFF;
+}
+
+.arrowBtn:hover .arrowsContainer {
+    transform: translateX(4%);
+}
+.arrowBtn:hover span {
+    background-color: #000;
+}
+
+.arrowBtn:hover span.arrowTail {
+    left: 6px;
+    width: 12px
+}
+.arrowBtn:focus {
+    outline: none;
+}
+

@@ -1,0 +1,83 @@
+:root {
+    --border-color: rgba(0, 0, 0, 0.3);
+    --font-family-main: "Quicksand";
+}
+
+.calendarHeader {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.periodPickerContainer {
+    display: flex;
+    justify-content: space-between;
+    width: 166px;
+    height: 55px;
+    border-right: 0.5px solid var(--border-color);
+    border-bottom: 0.5px solid var(--border-color);
+    border-radius: 14px 0 14px 0;
+
+}
+
+.periodRoller {
+    flex-direction: column;
+    justify-content: start;
+    flex-grow: 0;
+    flex-shrink: 0;
+    width: 60px;
+    margin-top: 0;
+    align-items: start;
+    padding: 0 8px;
+    font-family: var(--font-family-main), sans-serif;
+    border-radius: 14px 0 14px 0;
+    overflow: hidden;
+}
+.rollerItemContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    position: relative;
+    overflow: hidden;
+}
+
+.rollerItemContainer span {
+    height: 100%;
+    display: flex;
+    justify-content: start;
+    position: absolute;
+    transition: transform 0.3s ease-out, opacity 0.2s ease;
+}
+.monthContainer span {
+    align-items: start;
+
+}
+
+.yearContainer span {
+    z-index: 0;
+}
+.monthContainer {
+    font-size: 24px;
+    font-weight: 500;
+    width: 60px;
+    height: 30px;
+    margin-bottom: -4px;
+    padding-top: 2px;
+
+}
+
+
+.yearContainer {
+
+    font-size: 18px;
+    height: 20px;
+}
+
+.arrowsContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 76px;
+    padding-right: 8px;
+}

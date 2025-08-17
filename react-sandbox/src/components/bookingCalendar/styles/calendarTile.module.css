@@ -1,0 +1,44 @@
+.calendarTile {
+    display: flex;
+    width: 40px;
+    height: 42px;
+    flex-direction: column;
+    align-items: center;
+
+    justify-content: center;
+    border: 0.5px solid rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.calendarTile span {
+    font-family: 'Quicksand', sans-serif;
+    color: #000;
+}
+
+.dateLabel {
+    font-size: 14px;
+}
+
+.statusLabel {
+    width: 14px;
+    height: 4px;
+    border-radius: 4px;
+    transition: 0.3s ease-in-out;
+}
+.priceLabel {
+    font-size: 12px;
+}
+
+.calendarTile.__active {
+    background-color: #000;
+}
+
+.calendarTile.__active span {
+    color: #FFF;
+}
+
+.calendarTile.__active .statusLabel {
+    transform: scale(0)
+}
